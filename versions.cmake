@@ -56,9 +56,9 @@ superbuild_set_revision(openusd
   URL_MD5 c7b8e64f81d8569f9220e2f9c8a57317)
 
 superbuild_set_revision(openvdb
-  URL "https://github.com/AcademySoftwareFoundation/openvdb/archive/refs/tags/v13.0.0.tar.gz"
-  DOWNLOAD_NAME openvdb-v13.0.0.tar.gz
-  URL_MD5 7a10f529ed12d9e3ed6d3fd50f157378)
+  URL "https://github.com/AcademySoftwareFoundation/openvdb/archive/refs/tags/v14.0.0.tar.gz"
+  DOWNLOAD_NAME openvdb-v14.0.0.tar.gz
+  URL_MD5 862a1073d55caa785baa35c19e8b3417)
 
 # pybind11 cannot be updated in common-superbuild for now
 # https://gitlab.kitware.com/paraview/common-superbuild/-/work_items/87
