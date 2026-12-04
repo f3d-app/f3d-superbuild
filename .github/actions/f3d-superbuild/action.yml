@@ -150,6 +150,7 @@ runs:
       -DUSE_SYSTEM_python3=ON
       -DUSE_SYSTEM_pythonmako=ON
       -DUSE_SYSTEM_pythonpyyaml=ON
+      -DUSE_SYSTEM_pywin32=ON
       -Dvtk_GIT_TAG=${{ env.VTK_COMMIT_SHA }}
       -Dvtk_SOURCE_SELECTION=git
       ${{ runner.os == 'Linux' && '-DENABLE_egl=ON' || null }}
