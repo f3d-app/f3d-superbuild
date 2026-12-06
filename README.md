@@ -73,12 +73,23 @@ This repository also generate a nightly release of F3D.
  - `ENABLE_tbb`: ON by default, build and package TBB to enable multi-threading
  - `ENABLE_pybind11`: OFF by defaut, build pybind11 and F3D python bindings, not packageable
  - `ENABLE_webp`: ON by defaut, build and package WebP and the associated F3D module
- - `USE_SYSTEM_python3`: OFF by default, can be enabled if available as python is only a build time dependency
+ - `USE_SYSTEM_python3`: OFF by default, can be enabled if available as python is only a build time dependency, see below
+ - `mesa_FORCE_NO_ZLIB`: OFF by default, can be needed when building mesa without using system python
  - `f3d_SOURCE_SELECTION`: git by default, let the user choose the version of F3D to build and package
  - `f3d_GIT_TAG`: master by default, when using `-Df3d_SOURCE_SELECTION=git`, select the branch or commit to build
  - `vtk_SOURCE_SELECTION`: 9.6.1 by default, select the version of VTK to build and package
  - `vtk_GIT_TAG`: master by default, when using `-Dvtk_SOURCE_SELECTION=git`, select the branch or commit to build
  - `BUILD_TESTING`: ON by default, required for the packaging step
+
+# Using system python
+
+Using system python can be finicky, the needed options are:
+`-DUSE_SYSTEM_meson=ON -DUSE_SYSTEM_python3=ON -DUSE_SYSTEM_pythonmako=ON -DUSE_SYSTEM_pythonpyyaml=ON`.
+
+None of the other available python projects should be turned on, rely on automatic dependencies to find the correct projects.
+
+Please note `python3` is required in order to properly packaging. Building without python3 is possible in certain cases but
+the packaging step will then fail.
 
 # License
 see the BSD 3-Clause [LICENSE](LICENSE).
