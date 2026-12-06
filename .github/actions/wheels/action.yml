@@ -84,7 +84,7 @@ runs:
   # Copy to python bin dir needed for proper import
   - name: Download and extract Mesa Windows
     if: runner.os == 'Windows'
-    uses: f3d-app/install-mesa-windows-action@v3
+    uses: f3d-app/install-mesa-windows-action@v4
     with:
       path: ${{github.workspace}}\mesa
 
