@@ -178,7 +178,7 @@ runs:
 
   - name: Install Mesa opengl instead
     if: runner.os == 'Windows'
-    uses: f3d-app/install-mesa-windows-action@v3
+    uses: f3d-app/install-mesa-windows-action@v4
     with:
       path: C:\Windows\system32
 
