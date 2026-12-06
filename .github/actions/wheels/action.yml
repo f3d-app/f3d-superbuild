@@ -43,19 +43,16 @@ runs:
       path: fsbb/install
       key: fsbb-${{runner.os}}-${{env.VTK_COMMIT_SHA}}-4
 
-  - name: Set up Python macOS/Windows
-    if: runner.os != 'Linux'
+  - name: Set up Python
     uses: actions/setup-python@v7
     with:
       python-version: '3.13'
 
-  - name: Upgrade pip macOS/Windows
-    if: runner.os != 'Linux'
+  - name: Upgrade pip
     shell: bash
     run: python -m pip install --upgrade pip
 
-  - name: Install Python dependencies macOS/Windows
-    if: runner.os != 'Linux'
+  - name: Install Python dependencies
     shell: bash
     run: python -m pip install meson Mako PyYaml packaging setuptools
 
