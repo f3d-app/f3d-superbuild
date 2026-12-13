@@ -88,7 +88,7 @@ Using system python can be finicky, the needed options are:
 
 None of the other available python projects should be turned on, rely on automatic dependencies to find the correct projects.
 
-Please note `python3` is required in order to properly packaging. Building without python3 is possible in certain cases but
+Please note `python3` is required in order to properly package F3D. Building without python3 is possible in certain cases but
 the packaging step will then fail.
 
 # License
