@@ -48,7 +48,7 @@ runs:
     if: runner.os != 'Linux'
     uses: actions/setup-python@v7
     with:
-      python-version: '3.13'
+      python-version: '3.15'
 
   - name: Upgrade pip macOS/Windows
     if: runner.os != 'Linux'
