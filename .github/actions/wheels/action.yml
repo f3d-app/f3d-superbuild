@@ -41,13 +41,13 @@ runs:
     uses: actions/cache@v6
     with:
       path: fsbb/install
-      key: fsbb-${{runner.os}}-${{env.VTK_COMMIT_SHA}}-5
+      key: fsbb-${{runner.os}}-${{env.VTK_COMMIT_SHA}}-6
 
   - name: Set up Python macOS/Windows
     if: runner.os != 'Linux'
     uses: actions/setup-python@v7
     with:
-      python-version: '3.14'
+      python-version: '3.15'
 
   - name: Upgrade pip macOS/Windows
     if: runner.os != 'Linux'
