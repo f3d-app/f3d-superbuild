@@ -4,8 +4,6 @@
 export PATH=/venv/bin:$PATH
 export VIRTUAL_ENV=/venv
 
-echo $PATH
-
 # blosc is build shared because of https://gitlab.kitware.com/paraview/common-superbuild/-/work_items/91
 # tiff is build shared because of https://gitlab.kitware.com/paraview/common-superbuild/-/work_items/90
 # hdf5 is build shared because of https://gitlab.kitware.com/paraview/common-superbuild/-/work_items/86
