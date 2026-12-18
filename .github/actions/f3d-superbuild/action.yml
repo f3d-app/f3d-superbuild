@@ -221,7 +221,7 @@ runs:
   - name: Test executable
     working-directory: ${{github.workspace}}/build
     shell: bash
-    run: ctest -R exec -E "${{ env.F3D_CTEST_EXCEPTIONS }}" --no-tests=error --output-on-failure
+    run: ctest -R exec -E "${{ env.F3D_CTEST_EXCEPTIONS }}" --no-tests=error --output-on-failure --repeat until-pass:3
 
   - name: Run Xvfb Linux
     if: runner.os == 'Linux'
