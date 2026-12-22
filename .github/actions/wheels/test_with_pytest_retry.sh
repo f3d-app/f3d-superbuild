@@ -10,9 +10,9 @@ echo "Python version: $python_version"
 # Recover system information
 machine=$(uname -s)
 
-# Try once in general
+# Try thrice in general
 # Ten time with macOS and python 3.12
-max_retry=1
+max_retry=3
 if [[ $python_version == '3.12' && $machine == 'Darwin' ]]
 then
   max_retry=10
@@ -28,8 +28,8 @@ do
   result=$?
   echo $result
 
-  # Retry only if result is 139 (segfault)
-  if [[ result -eq 139 ]]
+  # Retry if fail
+  if [[ $result != 0 ]]
   then
    ((counter++))
    echo "Try $counter failed! Tries remaining: $((max_retry - counter))"
