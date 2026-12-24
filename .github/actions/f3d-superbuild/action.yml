@@ -63,7 +63,8 @@ runs:
   - name: Install and setup sccache
     uses: f3d-app/sccache-setup-action@v2
     with:
-      key: ${{inputs.raytracing_label}}-${{runner.os}}-${{inputs.cpu}}-0
+      key: sb-${{runner.os}}-${{inputs.cpu}}-0
+      optional_key: ${{inputs.raytracing_label}}
 
   - name: Setup msvc Windows
     if: runner.os == 'Windows'
